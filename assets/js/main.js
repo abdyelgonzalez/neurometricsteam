@@ -1,4 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
+  var year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".main-nav ul");
 
